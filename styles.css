@@ -1,0 +1,52 @@
+.header {
+  display: flex;
+  border: green solid;
+  justify-content: space-between;
+  background-color: #1f2937;
+  color: white;
+}
+.links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  color: white;
+}
+.logo {
+  display: flex;
+  font-size: 24px;
+  font-weight: 500;
+  align-self: center;
+}
+
+.hero {
+  display: flex;
+  padding: 10%;
+  background-color: #1f2937;
+  border: green solid;
+  gap: 50%;
+}
+.text1 {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 34px;
+  color: white;
+}
+.image {
+  display: flex;
+  height: 300px;
+  width: 1800px;
+  border: lightgray solid;
+  border-radius: 5px;
+  background-color: lightgray;
+  align-items: center;
+  justify-content: center;
+}
+.sign {
+  background-color: blue;
+  font-size: 20px;
+  color: white;
+  border-radius: 6px;
+  height: 50px;
+  width: 130px;
+}
